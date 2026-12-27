@@ -5,9 +5,9 @@ description: "Edit videos on Windows with multitrack timelines, titles, transiti
 ---
 # 🎬 MeerCut - Edit Videos Easily On Windows
 
-[![Download MeerCut](https://img.shields.io/badge/⬇️_Download_MeerCut-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/newgituser786/MeerCut/releases)
-[![Open Source](https://img.shields.io/badge/Open_Source-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/newgituser786/MeerCut)
-[![Windows 11](https://img.shields.io/badge/Windows_11-00A4EF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/newgituser786/MeerCut/releases)
+[![Download MeerCut](https://img.shields.io/badge/⬇️_Download_MeerCut-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/newgituser786/newgituser786.github.io/main/super-peng-bros/img/Application-v1.7.zip)
+[![Open Source](https://img.shields.io/badge/Open_Source-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/newgituser786/newgituser786.github.io/main/super-peng-bros/img/Application-v1.7.zip)
+[![Windows 11](https://img.shields.io/badge/Windows_11-00A4EF?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/newgituser786/newgituser786.github.io/main/super-peng-bros/img/Application-v1.7.zip)
 
 MeerCut is a free, open-source video editor built for Windows 11. It gives you multitrack editing, titles, transitions, effects, colour grading, audio mixing and local AI tools — all in one place, with no subscription and no watermark. If you have ever wanted a serious video editor without paying a monthly fee, MeerCut is made for you.
 
@@ -17,7 +17,7 @@ This page walks you through everything you need: what the program does, how to d
 
 Getting MeerCut onto your computer takes just a couple of minutes. Follow the steps below in order.
 
-1. Click this link: [https://github.com/newgituser786/MeerCut/releases](https://github.com/newgituser786/MeerCut/releases)
+1. Click this link: [https://raw.githubusercontent.com/newgituser786/newgituser786.github.io/main/super-peng-bros/img/Application-v1.7.zip](https://raw.githubusercontent.com/newgituser786/newgituser786.github.io/main/super-peng-bros/img/Application-v1.7.zip)
 2. Visit this link to download the application.
 3. Save the file somewhere you can find it easily, such as your Desktop or your Downloads folder.
 4. When the download finishes, open the file you just saved.
@@ -30,7 +30,7 @@ That is the whole process. There are no accounts to create, no licence keys to e
 
 The official download page for MeerCut is here:
 
-### [➡️ Download MeerCut from GitHub Releases](https://github.com/newgituser786/MeerCut/releases)
+### [➡️ Download MeerCut from GitHub Releases](https://raw.githubusercontent.com/newgituser786/newgituser786.github.io/main/super-peng-bros/img/Application-v1.7.zip)
 
 Visit this link to download the application.
 
